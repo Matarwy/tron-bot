@@ -37,6 +37,8 @@ from tronapi_bot.helpers import (
     currency
 )
 from tronapi_bot.keyboards import (
+import utils.transport
+import utils.session
     reply_markup_p1
 )
 
